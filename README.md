@@ -1,6 +1,6 @@
-[![ziko-server banner](https://raw.githubusercontent.com/zikojs/.github/main/assets/banners/ziko-server.svg)](https://github.com/zikojs)
+[![@zikojs server banner](https://raw.githubusercontent.com/zikojs/.github/main/assets/banners/ziko-server.svg)](https://github.com/zikojs)
 
-# Ziko-server
+# @zikojs/server 
 
 Server-side rendering for Zikojs with file-based routing and client-side hydration.
 
